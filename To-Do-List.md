@@ -1,6 +1,5 @@
 **TO-DO**
 
-* Fix the SRS on the Line piece
 * Fix/add sensitivity to stick
 
 * Add the MAX 7219 Digit display + code
